@@ -2,7 +2,7 @@
 
 Within the _client.js_ file when the socket receives a "new-pos" message.
 
-'''
+```
 socket.on('new-pos', function(newPosition) { // handling new sensor values
 
   let width = ctx.width;
@@ -26,7 +26,7 @@ socket.on('new-pos', function(newPosition) { // handling new sensor values
     previousPosition=newPosition; // update to the new position.
   }
 });
-'''
+```
 
 **2. What are the inputs to the drawing function?**
 
@@ -36,9 +36,9 @@ An array with two values, the x and y position of the cursor of the canvas.
 
 By emitting the message "reset" to the socket and executing the code below.
 
-'''
+```
 socket.on('reset', function() { // on a 'reset' message clean and reste firstMessage
   firstMessage=true;
   ctx.clear();
 });
-'''
+```
